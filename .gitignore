@@ -1,0 +1,7 @@
+logs/
+plugins/
+jars/*.jar
+*.pyc
+__pycache__/
+.env
+.idea/
